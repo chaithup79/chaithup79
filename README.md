@@ -58,12 +58,14 @@ I'm a Computer Science Engineer passionate about backend engineering, distribute
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=chaithup79&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaithup79&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="./profile/stats.svg" height="180" />
+  <img src="./profile/top-langs.svg" height="180" />
 </p>
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=chaithup79&theme=tokyonight&hide_border=true" />
